@@ -420,6 +420,7 @@ function enterReview(snapshot, report, { initialAnnId = null, requestedSection =
     vocabData: null,
     vocabMastered: new Set(),
     vocabLoading: false,
+    vocabError: "",
   };
   ctx.itemSection = buildItemSection(snapshot.paper);
   ctx.itemPart = buildItemPart(snapshot.paper);
@@ -495,18 +496,21 @@ function enterReview(snapshot, report, { initialAnnId = null, requestedSection =
   }));
   if (sections.includes("reading")) {
     ctx.vocabLoading = true;
+    ctx.vocabError = "";
     api.get(`/api/attempts/${snapshot.attemptId}/review-vocab`).then((data) => {
       if (STATE.ctx !== ctx || STATE.destroyed) return;
       ctx.vocabData = data;
       ctx.vocabMastered = new Set(data?.mastered || []);
       ctx.vocabLoading = false;
+      ctx.vocabError = "";
       if (ctx.section === "reading") {
         updateVocabReviewBarStats();
         applyAllHighlights();
       }
-    }).catch(() => {
+    }).catch((err) => {
       if (STATE.ctx !== ctx) return;
       ctx.vocabLoading = false;
+      ctx.vocabError = err?.message || "词库接口未就绪，请重启本地服务后刷新";
       updateVocabReviewBarStats();
     });
   }
@@ -781,6 +785,7 @@ function enter(snapshot) {
     vocabData: null,
     vocabMastered: new Set(),
     vocabLoading: false,
+    vocabError: "",
   };
   ctx.itemSection = buildItemSection(snapshot.paper);
   ctx.itemPart = buildItemPart(snapshot.paper);
@@ -2233,7 +2238,7 @@ function updateVocabReviewBarStats() {
     return;
   }
   if (!ctx.vocabData?.hitsByBlock) {
-    statsEl.textContent = "";
+    statsEl.textContent = ctx.vocabError ? `标注加载失败：${ctx.vocabError}` : "";
     return;
   }
   const passages = ctx.paper.reading?.passages || [];
