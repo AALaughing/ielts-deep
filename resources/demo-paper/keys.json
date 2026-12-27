@@ -1,0 +1,506 @@
+{
+  "l1": {
+    "kind": "text",
+    "accepted": [
+      "Sarah Whitfield",
+      "Sarah Whitfeld"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l2": {
+    "kind": "text",
+    "accepted": [
+      "14 June",
+      "14th June",
+      "June 14",
+      "June 14th"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l3": {
+    "kind": "text",
+    "accepted": [
+      "80",
+      "eighty"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l4": {
+    "kind": "text",
+    "accepted": [
+      "Garden Room"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l5": {
+    "kind": "text",
+    "accepted": [
+      "£250",
+      "250",
+      "250 pounds",
+      "two hundred and fifty",
+      "two hundred and fifty pounds"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l6": {
+    "kind": "text",
+    "accepted": [
+      "07700 900431",
+      "07700900431",
+      "07700 900 431"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l7": {
+    "kind": "single",
+    "correctOptionId": "A",
+    "maxScore": 1
+  },
+  "l8": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l9": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l10": {
+    "kind": "single",
+    "correctOptionId": "A",
+    "maxScore": 1
+  },
+  "l11": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l12": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l13": {
+    "kind": "single",
+    "correctOptionId": "A",
+    "maxScore": 1
+  },
+  "l14": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l15": {
+    "kind": "unordered",
+    "correctOptionIds": [
+      "A",
+      "B"
+    ],
+    "maxScore": 2
+  },
+  "l16": {
+    "kind": "single",
+    "correctOptionId": "D",
+    "maxScore": 1
+  },
+  "l17": {
+    "kind": "single",
+    "correctOptionId": "A",
+    "maxScore": 1
+  },
+  "l18": {
+    "kind": "single",
+    "correctOptionId": "E",
+    "maxScore": 1
+  },
+  "l19": {
+    "kind": "single",
+    "correctOptionId": "F",
+    "maxScore": 1
+  },
+  "l20": {
+    "kind": "single",
+    "correctOptionId": "C",
+    "maxScore": 1
+  },
+  "l21": {
+    "kind": "single",
+    "correctOptionId": "C",
+    "maxScore": 1
+  },
+  "l22": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l23": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l24": {
+    "kind": "single",
+    "correctOptionId": "C",
+    "maxScore": 1
+  },
+  "l25": {
+    "kind": "single",
+    "correctOptionId": "A",
+    "maxScore": 1
+  },
+  "l26": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "l27": {
+    "kind": "single",
+    "correctOptionId": "C",
+    "maxScore": 1
+  },
+  "l28": {
+    "kind": "single",
+    "correctOptionId": "E",
+    "maxScore": 1
+  },
+  "l29": {
+    "kind": "single",
+    "correctOptionId": "D",
+    "maxScore": 1
+  },
+  "l30": {
+    "kind": "text",
+    "accepted": [
+      "water"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l31": {
+    "kind": "text",
+    "accepted": [
+      "medicine"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l32": {
+    "kind": "text",
+    "accepted": [
+      "Europe"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l33": {
+    "kind": "text",
+    "accepted": [
+      "smuggling"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l34": {
+    "kind": "text",
+    "accepted": [
+      "London"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l35": {
+    "kind": "text",
+    "accepted": [
+      "telegraph"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l36": {
+    "kind": "text",
+    "accepted": [
+      "Assam"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l37": {
+    "kind": "text",
+    "accepted": [
+      "opium"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l38": {
+    "kind": "text",
+    "accepted": [
+      "Ceylon"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "l39": {
+    "kind": "text",
+    "accepted": [
+      "producer"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r1": {
+    "kind": "single",
+    "correctOptionId": "FALSE",
+    "maxScore": 1
+  },
+  "r2": {
+    "kind": "single",
+    "correctOptionId": "TRUE",
+    "maxScore": 1
+  },
+  "r3": {
+    "kind": "single",
+    "correctOptionId": "FALSE",
+    "maxScore": 1
+  },
+  "r4": {
+    "kind": "single",
+    "correctOptionId": "TRUE",
+    "maxScore": 1
+  },
+  "r5": {
+    "kind": "single",
+    "correctOptionId": "TRUE",
+    "maxScore": 1
+  },
+  "r6": {
+    "kind": "single",
+    "correctOptionId": "FALSE",
+    "maxScore": 1
+  },
+  "r7": {
+    "kind": "text",
+    "accepted": [
+      "wood"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r8": {
+    "kind": "text",
+    "accepted": [
+      "front"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r9": {
+    "kind": "text",
+    "accepted": [
+      "lower"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r10": {
+    "kind": "text",
+    "accepted": [
+      "comfortable"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r11": {
+    "kind": "text",
+    "accepted": [
+      "boneshaker"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r12": {
+    "kind": "text",
+    "accepted": [
+      "safety bicycle"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r13": {
+    "kind": "text",
+    "accepted": [
+      "1950s"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r14": {
+    "kind": "single",
+    "correctOptionId": "i",
+    "maxScore": 1
+  },
+  "r15": {
+    "kind": "single",
+    "correctOptionId": "ii",
+    "maxScore": 1
+  },
+  "r16": {
+    "kind": "single",
+    "correctOptionId": "iii",
+    "maxScore": 1
+  },
+  "r17": {
+    "kind": "single",
+    "correctOptionId": "iv",
+    "maxScore": 1
+  },
+  "r18": {
+    "kind": "single",
+    "correctOptionId": "v",
+    "maxScore": 1
+  },
+  "r19": {
+    "kind": "single",
+    "correctOptionId": "FALSE",
+    "maxScore": 1
+  },
+  "r20": {
+    "kind": "single",
+    "correctOptionId": "TRUE",
+    "maxScore": 1
+  },
+  "r21": {
+    "kind": "single",
+    "correctOptionId": "FALSE",
+    "maxScore": 1
+  },
+  "r22": {
+    "kind": "single",
+    "correctOptionId": "TRUE",
+    "maxScore": 1
+  },
+  "r23": {
+    "kind": "single",
+    "correctOptionId": "FALSE",
+    "maxScore": 1
+  },
+  "r24": {
+    "kind": "text",
+    "accepted": [
+      "flooding"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r25": {
+    "kind": "text",
+    "accepted": [
+      "habitat"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r26": {
+    "kind": "text",
+    "accepted": [
+      "structure"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r27": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "r28": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "r29": {
+    "kind": "single",
+    "correctOptionId": "A",
+    "maxScore": 1
+  },
+  "r30": {
+    "kind": "single",
+    "correctOptionId": "C",
+    "maxScore": 1
+  },
+  "r31": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "r32": {
+    "kind": "single",
+    "correctOptionId": "B",
+    "maxScore": 1
+  },
+  "r33": {
+    "kind": "single",
+    "correctOptionId": "NO",
+    "maxScore": 1
+  },
+  "r34": {
+    "kind": "single",
+    "correctOptionId": "YES",
+    "maxScore": 1
+  },
+  "r35": {
+    "kind": "single",
+    "correctOptionId": "NO",
+    "maxScore": 1
+  },
+  "r36": {
+    "kind": "single",
+    "correctOptionId": "YES",
+    "maxScore": 1
+  },
+  "r37": {
+    "kind": "text",
+    "accepted": [
+      "glymphatic"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r38": {
+    "kind": "text",
+    "accepted": [
+      "diseases",
+      "disease",
+      "illnesses",
+      "illness"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r39": {
+    "kind": "text",
+    "accepted": [
+      "memories",
+      "memory"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  },
+  "r40": {
+    "kind": "text",
+    "accepted": [
+      "routine",
+      "schedule"
+    ],
+    "caseSensitive": false,
+    "maxScore": 1
+  }
+}

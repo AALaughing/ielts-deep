@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "paperId": "demo-academic-01",
+  "version": "1",
+  "title": "Academic Demo 01",
+  "examType": "academic",
+  "license": {
+    "owner": "IELTS Local demo",
+    "usage": "original-demo",
+    "note": "功能演示题，难度未校准；听力为合成语音。"
+  },
+  "assets": [
+    {
+      "id": "audio-p1",
+      "path": "assets/listening-part1.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "id": "audio-p2",
+      "path": "assets/listening-part2.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "id": "audio-p3",
+      "path": "assets/listening-part3.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "id": "audio-p4",
+      "path": "assets/listening-part4.mp3",
+      "mime": "audio/mpeg"
+    },
+    {
+      "id": "audio-check",
+      "path": "assets/audio-check.mp3",
+      "mime": "audio/mpeg"
+    }
+  ]
+}

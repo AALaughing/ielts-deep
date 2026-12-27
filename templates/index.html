@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-reading-font="sans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IELTS Academic</title>
+  <link rel="icon" href="data:,">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("ielts-theme");
+        var rf = localStorage.getItem("ielts-reading-font");
+        var fs = localStorage.getItem("ielts-font-size");
+        if (t === "light" || t === "paper" || t === "dark" || t === "contrast") document.documentElement.dataset.theme = t;
+        if (rf === "sans" || rf === "serif") document.documentElement.dataset.readingFont = rf;
+        if (fs && Number(fs) >= 14 && Number(fs) <= 22) document.documentElement.style.setProperty("--font-size", Number(fs) + "px");
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/static/style.css?v={{ app_version }}">
+</head>
+<body>
+  <div id="app">
+    <div class="boot">正在加载本地考试系统…</div>
+  </div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+  <div id="modal-root"></div>
+  <noscript>本软件需要启用 JavaScript。</noscript>
+  <script>
+    (function () {
+      window.__IELTS_BOOTED__ = false;
+      var lastErr = "";
+      function showBootError(detail) {
+        if (window.__IELTS_BOOTED__) return;
+        var root = document.getElementById("app");
+        if (!root) return;
+        var safe = String(detail || lastErr || "").replace(/[&<>]/g, function (c) {
+          return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c];
+        });
+        root.innerHTML =
+          '<div class="card" style="max-width:560px;margin:64px auto;padding:26px">' +
+          '<h2 style="margin:0 0 10px">界面初始化未完成</h2>' +
+          '<p class="small muted">可能是浏览器缓存了旧版脚本，或旧版服务未重启导致版本不匹配。</p>' +
+          (safe ? '<pre class="small" style="white-space:pre-wrap;color:var(--danger,#b91c1c);margin:10px 0">' + safe + "</pre>" : "") +
+          '<div class="row" style="margin-top:14px">' +
+          '<button type="button" class="btn primary" id="boot-hard-reload">强制刷新页面</button>' +
+          "</div></div>";
+        var btn = document.getElementById("boot-hard-reload");
+        if (btn) {
+          btn.onclick = function () {
+            location.replace("/?_r=" + Date.now() + (location.hash || "#/"));
+          };
+        }
+      }
+      window.addEventListener("error", function (e) {
+        if (!window.__IELTS_BOOTED__ && e && e.message) lastErr = e.message;
+      });
+      window.addEventListener("unhandledrejection", function (e) {
+        if (!window.__IELTS_BOOTED__ && e && e.reason) lastErr = e.reason.message || String(e.reason);
+      });
+      window.__IELTS_SHOW_BOOT_ERROR__ = showBootError;
+      window.setTimeout(function () {
+        if (!window.__IELTS_BOOTED__) showBootError(lastErr || "脚本加载超时（4.5 秒内未启动）");
+      }, 4500);
+    })();
+  </script>
+  <script type="module" src="/static/js/app.js?v={{ app_version }}" onerror="window.__IELTS_SHOW_BOOT_ERROR__ && window.__IELTS_SHOW_BOOT_ERROR__('主模块 /static/js/app.js 加载失败，请确认后台服务已重启并刷新。')"></script>
+</body>
+</html>

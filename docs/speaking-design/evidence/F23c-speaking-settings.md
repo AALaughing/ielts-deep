@@ -1,0 +1,11 @@
+### F23c 口语设置
+- 状态：PASS
+- 实际改动：新增 `speaking/settings.py` 与 GET/PUT `/api/speaking/settings`；设置写入旧软件SQLite的`speaking`命名空间；增加 `#/speaking/settings` 页面并从口语题库链接进入；目标分数、讲解语言、ASR模型档位（Small/Medium）、可选自定义ASR目录、Codex模型名和字号均可编辑；口语库、练习和模考套题加载时应用保存的题目字号。
+- 默认与校验：目标分数默认7.0，支持4.0–9.0半分档；语言中文/英文；字号12–24；路径/模型名仅保存文本。请求拒绝API密钥等未知字段，界面说明认证由本机Codex管理。
+- 自动验证：Python编译通过；口语页面/应用JavaScript语法检查通过；Speaking测试16/16通过，包括默认值、非法值拒绝、SQLite重开持久化。
+- API验证：GET默认目标7.0；PUT目标7.5、英文解释、ASR目录、Codex模型名和字号返回已保存值；非法7.25及apiKey字段返回400；重建应用后设置仍保留且响应不含凭证。
+- 人工验证：隔离设置页面将目标设为7.5、解释语言切为English、字号改为20px，填写测试ASR目录和Codex模型名；点击保存并刷新页面，所有值仍显示。临时应用和测试数据库已关闭并删除；正式用户数据库未参与写入。
+- 保存验证：关闭并重开隔离Flask应用后，API与设置页均返回相同值。
+- 未验证部分：ASR目录是否包含可用模型由F11连接检查验收；Codex模型名是否被本机Codex接受由F13真实连接验收。本目标只保存偏好，不宣称模型已连接。
+- 2026-11-16 follow-up：`asrModel` 新增Small/Medium持久化选择；在隔离UI中选择Medium、保存并刷新后仍保留Medium，ASR状态显示 `ready` 且指向 `models/faster-whisper-medium`。此检查只写入隔离测试数据库，没有改动用户偏好。
+- 下一目标：F23d 口语数据备份与恢复。

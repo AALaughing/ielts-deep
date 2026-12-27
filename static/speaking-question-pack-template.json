@@ -1,0 +1,33 @@
+{
+  "format": "ielts-speaking-question-pack",
+  "version": 1,
+  "packId": "my-speaking-pack-v1",
+  "title": "我的口语题包",
+  "topics": [
+    {
+      "id": "weekends",
+      "title": "Weekends"
+    }
+  ],
+  "questions": [
+    {
+      "id": "weekends-p1-1",
+      "topicId": "weekends",
+      "part": 1,
+      "prompt": "Do you usually do anything special on weekends?",
+      "cue": []
+    },
+    {
+      "id": "weekends-p2-1",
+      "topicId": "weekends",
+      "part": 2,
+      "prompt": "Describe a weekend that you enjoyed.",
+      "cue": [
+        "When it was",
+        "What you did",
+        "Who you spent it with",
+        "Why you enjoyed it"
+      ]
+    }
+  ]
+}

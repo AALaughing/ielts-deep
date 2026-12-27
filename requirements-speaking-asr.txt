@@ -1,0 +1,2 @@
+# Optional offline Speech Recognition dependencies; install with tools/setup-speaking-asr.cmd.
+faster-whisper>=1.1,<2

@@ -1,0 +1,2435 @@
+{
+  "listening": {
+    "parts": [
+      {
+        "id": "lp1",
+        "groupIds": [
+          "lg1",
+          "lg2"
+        ]
+      },
+      {
+        "id": "lp2",
+        "groupIds": [
+          "lg3",
+          "lg4",
+          "lg5"
+        ]
+      },
+      {
+        "id": "lp3",
+        "groupIds": [
+          "lg6",
+          "lg7"
+        ]
+      },
+      {
+        "id": "lp4",
+        "groupIds": [
+          "lg8"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "id": "seg-lp1",
+        "kind": "audio",
+        "assetId": "audio-p1",
+        "durationMs": 107119
+      },
+      {
+        "id": "seg-lp2",
+        "kind": "audio",
+        "assetId": "audio-p2",
+        "durationMs": 132589
+      },
+      {
+        "id": "seg-lp3",
+        "kind": "audio",
+        "assetId": "audio-p3",
+        "durationMs": 132265
+      },
+      {
+        "id": "seg-lp4",
+        "kind": "audio",
+        "assetId": "audio-p4",
+        "durationMs": 112004
+      },
+      {
+        "id": "seg-check",
+        "kind": "silence",
+        "purpose": "check",
+        "durationMs": 120000
+      }
+    ]
+  },
+  "reading": {
+    "durationMs": 3600000,
+    "passages": [
+      {
+        "id": "rp1",
+        "title": "The Bicycle's Long Road",
+        "blocks": [
+          {
+            "id": "r1a",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "The bicycle is one of the most efficient machines ever invented, but its early history was far from smooth. In 1817, the German inventor Karl von Drais built a wooden machine called the draisine. It had two wheels, a seat and a handlebar, but no pedals. The rider moved forward by pushing his feet against the ground. On the rough roads of the time, the ride was uncomfortable, and the machine was seen mainly as a curiosity. Drais patented his design, and copies soon appeared in Britain and France."
+              }
+            ]
+          },
+          {
+            "id": "r1b",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "In the 1860s, French inventors added pedals directly to the front wheel. The resulting machine, the velocipede, was faster, but its iron tyres and rigid frame made it extremely uncomfortable. British riders nicknamed it the 'boneshaker'. A ride of twenty kilometres could leave a rider exhausted. Despite this, the velocipede became the first bicycle to be produced in large numbers."
+              }
+            ]
+          },
+          {
+            "id": "r1c",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "The 1870s brought the penny-farthing, with a very large front wheel and a tiny rear wheel. The large front wheel allowed greater speed, but the rider sat high above the ground, and a fall could be serious. The design was replaced in 1885 by the Rover safety bicycle, which had two wheels of equal size, a chain driving the rear wheel, and a much lower seat. Three years later, John Dunlop introduced the pneumatic tyre, which made cycling far more comfortable. The Rover's diamond frame is still the basis of most bicycles today."
+              }
+            ]
+          },
+          {
+            "id": "r1d",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "The safety bicycle changed more than transport. It was easier to ride and cheaper to own, and it gave many people a new sense of freedom. For women in particular, the bicycle challenged restrictive clothing and social expectations. Skirts became shorter, and divided skirts or bloomers became acceptable for cycling. Some doctors claimed that cycling was good for health, while others warned that it was dangerous for women. Cycling clubs and magazines appeared in cities across Europe and North America, and the bicycle made it easier for workers to travel to jobs beyond walking distance."
+              }
+            ]
+          },
+          {
+            "id": "r1e",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "Bicycle use did not grow steadily forever. In the 1950s, rising car ownership led to a sharp decline in cycling in many countries. Cars were seen as modern and convenient, and many cities built roads rather than cycle paths. The oil crisis of the 1970s prompted a brief revival, and by the 1990s cities such as Copenhagen and Amsterdam had begun to build extensive cycle networks. Today, the bicycle is promoted as a clean, healthy alternative to the car, and electric bikes have brought new riders back to cycling."
+              }
+            ]
+          }
+        ],
+        "groupIds": [
+          "rg1",
+          "rg2",
+          "rg3"
+        ]
+      },
+      {
+        "id": "rp2",
+        "title": "Green Roofs: A Living Layer",
+        "blocks": [
+          {
+            "id": "r2a",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "A  A green roof is a layer of vegetation planted on top of a building. It is not simply a few pots on a balcony. A typical system has several layers: a waterproof membrane, a drainage layer, a growing medium, and plants. Green roofs are usually divided into two types. Extensive roofs are shallow and lightweight, and are planted with grasses, mosses and small flowers. Intensive roofs are deeper and heavier, and can support trees, paths and even seating areas. Extensive roofs are cheaper to install and need less maintenance, while intensive roofs require more water, feeding and structural support."
+              }
+            ]
+          },
+          {
+            "id": "r2b",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "B  One of the strongest arguments for green roofs is their effect on rainwater. In a city, roads and roofs are hard surfaces, so rain runs quickly into drains and rivers. A green roof absorbs some of this water and slows the rest down. During a heavy storm, this can reduce the risk of flooding and lower the pressure on drainage systems. The amount of water retained depends on the depth of the growing medium, the type of plants and the weather, but even a shallow roof can make a difference."
+              }
+            ]
+          },
+          {
+            "id": "r2c",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "C  Green roofs can also affect temperature. Plants and soil absorb heat from the sun instead of reflecting it, and water evaporating from the leaves cools the air. This can reduce the 'urban heat island' effect, in which cities are warmer than the countryside around them. On individual buildings, a green roof can reduce heat loss in winter and heat gain in summer, although the savings depend on the climate, the insulation of the building and the depth of the roof. In hot cities, the cooling effect may be more important than the insulation effect."
+              }
+            ]
+          },
+          {
+            "id": "r2d",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "D  Wildlife is another benefit. Green roofs can provide habitat for birds, bees, butterflies and other insects, especially in dense urban areas where green space is scarce. Some cities have used green roofs to create 'stepping stones' between parks, allowing species to move across the city. In London, several green roofs have been designed specifically for black redstarts, a rare bird. Researchers have found that even small roofs can support a surprising variety of plants and insects, although the value for wildlife is greater when roofs are large, connected and planted with native species."
+              }
+            ]
+          },
+          {
+            "id": "r2e",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "E  Green roofs are not without problems. Installation can be expensive, and the structure of the building must be strong enough to support the extra weight of soil, water and plants. Maintenance is also needed: drains can become blocked, and plants may need watering in dry periods. In some cases, the cost is difficult to justify for a single building, even if the benefits are shared by the wider city. Poor design can lead to leaks, and the wrong plants may die or spread into surrounding areas."
+              }
+            ]
+          },
+          {
+            "id": "r2f",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "F  Policy has played an important role in the growth of green roofs. Stuttgart, Germany, has required green roofs on many new buildings since the 1980s, and other cities have followed with grants, planning rules and demonstration projects. Singapore offers financial support for green roofs and walls as part of its effort to make the city cooler and greener. Researchers are now studying how green roofs perform over many years, how they affect energy use in different climates, and how they can be designed to support both people and wildlife. The evidence is promising, but it is not yet enough to say that every roof should be green."
+              }
+            ]
+          }
+        ],
+        "groupIds": [
+          "rg4",
+          "rg5",
+          "rg6"
+        ]
+      },
+      {
+        "id": "rp3",
+        "title": "The Restless Brain: Why We Sleep",
+        "blocks": [
+          {
+            "id": "r3a",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sleep is one of the most familiar parts of human life, yet it remains surprisingly mysterious. We spend about a third of our lives asleep, but there is no single explanation that satisfies all researchers. Sleep is clearly necessary: people who are prevented from sleeping become confused, irritable and unable to concentrate, and extreme sleep deprivation can be dangerous. The brain does not simply switch off. Instead, it moves through a series of stages, including light sleep, deep slow-wave sleep and rapid eye movement (REM) sleep. Each stage has a different pattern of brain activity, and each may serve a different purpose."
+              }
+            ]
+          },
+          {
+            "id": "r3b",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "One of the most studied functions of sleep is memory. During deep sleep, the brain appears to replay patterns of activity that were recorded during the day. This process is thought to help move information from the hippocampus, a temporary store, to the neocortex, where longer-term memories are held. In one experiment, students who slept after learning a list of words remembered more than students who stayed awake for the same period. Sleep may also help with creativity, allowing the brain to connect ideas that were previously separate."
+              }
+            ]
+          },
+          {
+            "id": "r3c",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "Another important discovery concerns waste. The brain uses a lot of energy, and this produces waste products. During deep sleep, the flow of fluid through the brain increases, and a network called the glymphatic system clears more waste than it does during wakefulness. One of the substances removed is linked to Alzheimer's disease. This does not mean that a single good night's sleep prevents dementia, but it does suggest that long-term sleep problems may increase the risk. The discovery has changed the way scientists think about sleep: it is not only for rest, but also for cleaning and repair."
+              }
+            ]
+          },
+          {
+            "id": "r3d",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "Sleep is controlled by two systems. The first is a daily clock in the brain, which responds to light and darkness. When light enters the eyes in the morning, the clock signals the body to become alert. In the evening, the hormone melatonin is released, making us feel sleepy. The second system is a pressure to sleep that builds up while we are awake and is relieved by sleep. When the two systems are out of step, as happens in shift work or after a long flight, people feel tired at the wrong times and may struggle to sleep when they need to."
+              }
+            ]
+          },
+          {
+            "id": "r3e",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "Many people believe that six hours of sleep is enough, but the evidence does not support this for most adults. Studies suggest that consistently sleeping less than seven hours is associated with poorer concentration, a weaker immune system and a higher risk of health problems. It is also a myth that a long lie-in at the weekend can fully repay the 'sleep debt' built up during the week. The body clock is sensitive to routine, and irregular sleep can make the problem worse. Caffeine and alcohol may help people fall asleep, but they can disturb the quality of sleep later in the night."
+              }
+            ]
+          },
+          {
+            "id": "r3f",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "The practical advice from sleep research is simple, although it is not always easy to follow. Adults should aim for seven to nine hours a night, and try to go to bed and get up at roughly the same time every day, including at weekends. Morning light helps to set the body clock, while bright screens late at night can delay it. Regular exercise and a cool, dark bedroom can also help. Sleeping pills may be useful for short periods, but they are not a long-term solution for most people. The aim is not to achieve a perfect night's sleep every time, but to build habits that support good sleep over months and years."
+              }
+            ]
+          }
+        ],
+        "groupIds": [
+          "rg7",
+          "rg8",
+          "rg9"
+        ]
+      }
+    ]
+  },
+  "writing": {
+    "durationMs": 3600000,
+    "tasks": [
+      {
+        "id": "wt1",
+        "minWords": 150,
+        "blocks": [
+          {
+            "id": "wt1-prompt",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "The table below shows the percentage of households with internet access in four countries in 2000, 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words."
+              }
+            ]
+          },
+          {
+            "id": "wt1-table",
+            "type": "table",
+            "rows": [
+              [
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "Country"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "2000"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "2010"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "2020"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "Canada"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "51%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "80%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "94%"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "Japan"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "34%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "78%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "91%"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "Brazil"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "10%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "41%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "81%"
+                    }
+                  ]
+                }
+              ],
+              [
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "India"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "1%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "8%"
+                    }
+                  ]
+                },
+                {
+                  "runs": [
+                    {
+                      "type": "text",
+                      "text": "43%"
+                    }
+                  ]
+                }
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wt2",
+        "minWords": 250,
+        "blocks": [
+          {
+            "id": "wt2-prompt",
+            "type": "paragraph",
+            "runs": [
+              {
+                "type": "text",
+                "text": "Some people believe that universities should only offer courses that lead to good jobs. Others think that universities should teach subjects for their own sake. Discuss both views and give your own opinion. Write at least 250 words."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "groups": [
+    {
+      "id": "lg1",
+      "instruction": "Complete the booking form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "presentation": "completion",
+      "blocks": [
+        {
+          "id": "l1-table",
+          "type": "table",
+          "rows": [
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Event"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Wedding reception"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Contact name"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "gap",
+                    "itemId": "l1"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Date"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "gap",
+                    "itemId": "l2"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Number of guests"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "gap",
+                    "itemId": "l3"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Room"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "gap",
+                    "itemId": "l4"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Deposit"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "gap",
+                    "itemId": "l5"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "runs": [
+                  {
+                    "type": "text",
+                    "text": "Phone"
+                  }
+                ]
+              },
+              {
+                "runs": [
+                  {
+                    "type": "gap",
+                    "itemId": "l6"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ],
+      "items": [
+        {
+          "id": "l1",
+          "numbers": [
+            1
+          ],
+          "prompt": "Contact name",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 2,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l2",
+          "numbers": [
+            2
+          ],
+          "prompt": "Date",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 2,
+            "numberAllowance": 1
+          }
+        },
+        {
+          "id": "l3",
+          "numbers": [
+            3
+          ],
+          "prompt": "Number of guests",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 1
+          }
+        },
+        {
+          "id": "l4",
+          "numbers": [
+            4
+          ],
+          "prompt": "Room",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 2,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l5",
+          "numbers": [
+            5
+          ],
+          "prompt": "Deposit",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 5,
+            "numberAllowance": 1
+          }
+        },
+        {
+          "id": "l6",
+          "numbers": [
+            6
+          ],
+          "prompt": "Phone",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 0,
+            "numberAllowance": 3
+          }
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "lg2",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "presentation": "plain",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l7",
+          "numbers": [
+            7
+          ],
+          "prompt": "What is included in the price?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Evening buffet"
+            },
+            {
+              "id": "B",
+              "text": "Table decorations"
+            },
+            {
+              "id": "C",
+              "text": "Parking"
+            }
+          ]
+        },
+        {
+          "id": "l8",
+          "numbers": [
+            8
+          ],
+          "prompt": "Where should guests park?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "The main car park"
+            },
+            {
+              "id": "B",
+              "text": "The overflow car park"
+            },
+            {
+              "id": "C",
+              "text": "The car park across the road"
+            }
+          ]
+        },
+        {
+          "id": "l9",
+          "numbers": [
+            9
+          ],
+          "prompt": "What time must the music finish?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "11:00"
+            },
+            {
+              "id": "B",
+              "text": "11:30"
+            },
+            {
+              "id": "C",
+              "text": "Midnight"
+            }
+          ]
+        },
+        {
+          "id": "l10",
+          "numbers": [
+            10
+          ],
+          "prompt": "What does Sarah need to send?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "The guest list"
+            },
+            {
+              "id": "B",
+              "text": "The menu choices"
+            },
+            {
+              "id": "C",
+              "text": "The deposit"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "lg3",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "presentation": "plain",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l11",
+          "numbers": [
+            11
+          ],
+          "prompt": "When was the festival first held?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "1998"
+            },
+            {
+              "id": "B",
+              "text": "2005"
+            },
+            {
+              "id": "C",
+              "text": "2012"
+            }
+          ]
+        },
+        {
+          "id": "l12",
+          "numbers": [
+            12
+          ],
+          "prompt": "What is the main aim of the festival?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "To promote electric bikes"
+            },
+            {
+              "id": "B",
+              "text": "To raise money for a local charity"
+            },
+            {
+              "id": "C",
+              "text": "To reopen the railway station"
+            }
+          ]
+        },
+        {
+          "id": "l13",
+          "numbers": [
+            13
+          ],
+          "prompt": "What is new at the festival this year?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Electric bike trials"
+            },
+            {
+              "id": "B",
+              "text": "A film screening"
+            },
+            {
+              "id": "C",
+              "text": "A history walk"
+            }
+          ]
+        },
+        {
+          "id": "l14",
+          "numbers": [
+            14
+          ],
+          "prompt": "Where does the festival take place?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "In the town hall"
+            },
+            {
+              "id": "B",
+              "text": "At the old railway station"
+            },
+            {
+              "id": "C",
+              "text": "Beside the main car park"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "lg4",
+      "instruction": "Choose TWO letters, A-E.",
+      "presentation": "plain",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l15",
+          "numbers": [
+            15,
+            16
+          ],
+          "prompt": "Which TWO things do volunteers receive?",
+          "input": "multi",
+          "options": [
+            {
+              "id": "A",
+              "text": "A free lunch"
+            },
+            {
+              "id": "B",
+              "text": "A festival T-shirt"
+            },
+            {
+              "id": "C",
+              "text": "A free bike repair"
+            },
+            {
+              "id": "D",
+              "text": "A parking permit"
+            },
+            {
+              "id": "E",
+              "text": "A cinema ticket"
+            }
+          ],
+          "maxSelections": 2
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "lg5",
+      "instruction": "What activity is available for each group of people? Choose the correct letter, A-F.",
+      "presentation": "matching",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l16",
+          "numbers": [
+            17
+          ],
+          "prompt": "Children",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Guided ride"
+            },
+            {
+              "id": "B",
+              "text": "Repair clinic"
+            },
+            {
+              "id": "C",
+              "text": "Film screening"
+            },
+            {
+              "id": "D",
+              "text": "Family picnic"
+            },
+            {
+              "id": "E",
+              "text": "Racing"
+            },
+            {
+              "id": "F",
+              "text": "History walk"
+            }
+          ]
+        },
+        {
+          "id": "l17",
+          "numbers": [
+            18
+          ],
+          "prompt": "Beginners",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Guided ride"
+            },
+            {
+              "id": "B",
+              "text": "Repair clinic"
+            },
+            {
+              "id": "C",
+              "text": "Film screening"
+            },
+            {
+              "id": "D",
+              "text": "Family picnic"
+            },
+            {
+              "id": "E",
+              "text": "Racing"
+            },
+            {
+              "id": "F",
+              "text": "History walk"
+            }
+          ]
+        },
+        {
+          "id": "l18",
+          "numbers": [
+            19
+          ],
+          "prompt": "Experienced cyclists",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Guided ride"
+            },
+            {
+              "id": "B",
+              "text": "Repair clinic"
+            },
+            {
+              "id": "C",
+              "text": "Film screening"
+            },
+            {
+              "id": "D",
+              "text": "Family picnic"
+            },
+            {
+              "id": "E",
+              "text": "Racing"
+            },
+            {
+              "id": "F",
+              "text": "History walk"
+            }
+          ]
+        },
+        {
+          "id": "l19",
+          "numbers": [
+            20
+          ],
+          "prompt": "People interested in local history",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Guided ride"
+            },
+            {
+              "id": "B",
+              "text": "Repair clinic"
+            },
+            {
+              "id": "C",
+              "text": "Film screening"
+            },
+            {
+              "id": "D",
+              "text": "Family picnic"
+            },
+            {
+              "id": "E",
+              "text": "Racing"
+            },
+            {
+              "id": "F",
+              "text": "History walk"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": true
+    },
+    {
+      "id": "lg6",
+      "instruction": "Choose the correct letter, A, B or C.",
+      "presentation": "plain",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l20",
+          "numbers": [
+            21
+          ],
+          "prompt": "What is the main focus of the project?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Food production"
+            },
+            {
+              "id": "B",
+              "text": "Building insulation"
+            },
+            {
+              "id": "C",
+              "text": "Community wellbeing"
+            }
+          ]
+        },
+        {
+          "id": "l21",
+          "numbers": [
+            22
+          ],
+          "prompt": "Why did they choose the Mill Street site?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "It was easy to access"
+            },
+            {
+              "id": "B",
+              "text": "It had been recently renovated"
+            },
+            {
+              "id": "C",
+              "text": "It had a wide variety of users"
+            }
+          ]
+        },
+        {
+          "id": "l22",
+          "numbers": [
+            23
+          ],
+          "prompt": "What problem did they have?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Equipment failure"
+            },
+            {
+              "id": "B",
+              "text": "A low response rate"
+            },
+            {
+              "id": "C",
+              "text": "A delay in getting permission"
+            }
+          ]
+        },
+        {
+          "id": "l23",
+          "numbers": [
+            24
+          ],
+          "prompt": "What surprised them most?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Younger people used the garden most"
+            },
+            {
+              "id": "B",
+              "text": "Older residents used the garden most"
+            },
+            {
+              "id": "C",
+              "text": "Children were not allowed in the garden"
+            }
+          ]
+        },
+        {
+          "id": "l24",
+          "numbers": [
+            25
+          ],
+          "prompt": "What will they do next?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Expand the sample"
+            },
+            {
+              "id": "B",
+              "text": "Change the method"
+            },
+            {
+              "id": "C",
+              "text": "Present at a student conference"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "lg7",
+      "instruction": "Which section of the report does each comment refer to? Choose the correct letter, A-E.",
+      "presentation": "matching",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l25",
+          "numbers": [
+            26
+          ],
+          "prompt": "There is too much detail about previous studies.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Introduction"
+            },
+            {
+              "id": "B",
+              "text": "Methodology"
+            },
+            {
+              "id": "C",
+              "text": "Results"
+            },
+            {
+              "id": "D",
+              "text": "Discussion"
+            },
+            {
+              "id": "E",
+              "text": "Conclusion"
+            }
+          ]
+        },
+        {
+          "id": "l26",
+          "numbers": [
+            27
+          ],
+          "prompt": "The map of the site needs to be clearer.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Introduction"
+            },
+            {
+              "id": "B",
+              "text": "Methodology"
+            },
+            {
+              "id": "C",
+              "text": "Results"
+            },
+            {
+              "id": "D",
+              "text": "Discussion"
+            },
+            {
+              "id": "E",
+              "text": "Conclusion"
+            }
+          ]
+        },
+        {
+          "id": "l27",
+          "numbers": [
+            28
+          ],
+          "prompt": "Include more quotes from the residents.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Introduction"
+            },
+            {
+              "id": "B",
+              "text": "Methodology"
+            },
+            {
+              "id": "C",
+              "text": "Results"
+            },
+            {
+              "id": "D",
+              "text": "Discussion"
+            },
+            {
+              "id": "E",
+              "text": "Conclusion"
+            }
+          ]
+        },
+        {
+          "id": "l28",
+          "numbers": [
+            29
+          ],
+          "prompt": "The recommendation about opening hours is unrealistic.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Introduction"
+            },
+            {
+              "id": "B",
+              "text": "Methodology"
+            },
+            {
+              "id": "C",
+              "text": "Results"
+            },
+            {
+              "id": "D",
+              "text": "Discussion"
+            },
+            {
+              "id": "E",
+              "text": "Conclusion"
+            }
+          ]
+        },
+        {
+          "id": "l29",
+          "numbers": [
+            30
+          ],
+          "prompt": "Compare the findings with the Melbourne study.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "Introduction"
+            },
+            {
+              "id": "B",
+              "text": "Methodology"
+            },
+            {
+              "id": "C",
+              "text": "Results"
+            },
+            {
+              "id": "D",
+              "text": "Discussion"
+            },
+            {
+              "id": "E",
+              "text": "Conclusion"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": true
+    },
+    {
+      "id": "lg8",
+      "instruction": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "presentation": "completion",
+      "blocks": [],
+      "items": [
+        {
+          "id": "l30",
+          "numbers": [
+            31
+          ],
+          "prompt": "Tea leaves fell into boiling ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l31",
+          "numbers": [
+            32
+          ],
+          "prompt": "At first, tea was used as a ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l32",
+          "numbers": [
+            33
+          ],
+          "prompt": "Dutch traders brought tea to ______ in the 17th century.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l33",
+          "numbers": [
+            34
+          ],
+          "prompt": "A high tax on tea led to widespread ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l34",
+          "numbers": [
+            35
+          ],
+          "prompt": "Tea clippers raced from China to ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l35",
+          "numbers": [
+            36
+          ],
+          "prompt": "The invention of the ______ helped traders learn prices faster.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l36",
+          "numbers": [
+            37
+          ],
+          "prompt": "The first successful plantations in India were in ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l37",
+          "numbers": [
+            38
+          ],
+          "prompt": "The ______ trade was closely linked to tea.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l38",
+          "numbers": [
+            39
+          ],
+          "prompt": "By 1900, tea was also grown in ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "l39",
+          "numbers": [
+            40
+          ],
+          "prompt": "China is still the largest ______ of tea.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg1",
+      "instruction": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "presentation": "judgment",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r1",
+          "numbers": [
+            1
+          ],
+          "prompt": "The draisine had pedals.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r2",
+          "numbers": [
+            2
+          ],
+          "prompt": "The velocipede was nicknamed the 'boneshaker' because of its uncomfortable ride.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r3",
+          "numbers": [
+            3
+          ],
+          "prompt": "The penny-farthing was safer than the Rover safety bicycle.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r4",
+          "numbers": [
+            4
+          ],
+          "prompt": "The Rover used a chain to drive the rear wheel.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r5",
+          "numbers": [
+            5
+          ],
+          "prompt": "The bicycle contributed to changes in women's clothing.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r6",
+          "numbers": [
+            6
+          ],
+          "prompt": "Bicycle use declined in the 1950s only because of fuel shortages.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg2",
+      "instruction": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+      "presentation": "completion",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r7",
+          "numbers": [
+            7
+          ],
+          "prompt": "The 1817 draisine was made mainly of ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r8",
+          "numbers": [
+            8
+          ],
+          "prompt": "The velocipede's pedals were attached to the ______ wheel.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r9",
+          "numbers": [
+            9
+          ],
+          "prompt": "The Rover's seat was much ______ than the penny-farthing's.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r10",
+          "numbers": [
+            10
+          ],
+          "prompt": "Dunlop's pneumatic tyre made cycling more ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg3",
+      "instruction": "Answer the questions below. Write NO MORE THAN TWO WORDS for each answer.",
+      "presentation": "completion",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r11",
+          "numbers": [
+            11
+          ],
+          "prompt": "What nickname did British riders give the velocipede?",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 2,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r12",
+          "numbers": [
+            12
+          ],
+          "prompt": "Which 1885 design made cycling safer?",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 2,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r13",
+          "numbers": [
+            13
+          ],
+          "prompt": "In which decade did rising car ownership cause cycling to decline?",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 1
+          }
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg4",
+      "instruction": "Choose the correct heading for paragraphs A-E from the list of headings below.",
+      "presentation": "matching",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r14",
+          "numbers": [
+            14
+          ],
+          "prompt": "Paragraph A",
+          "input": "single",
+          "options": [
+            {
+              "id": "i",
+              "text": "How a green roof is constructed"
+            },
+            {
+              "id": "ii",
+              "text": "Managing rainwater"
+            },
+            {
+              "id": "iii",
+              "text": "Reducing urban heat"
+            },
+            {
+              "id": "iv",
+              "text": "Benefits for wildlife"
+            },
+            {
+              "id": "v",
+              "text": "Costs and structural limits"
+            },
+            {
+              "id": "vi",
+              "text": "A long history"
+            },
+            {
+              "id": "vii",
+              "text": "Government rules"
+            },
+            {
+              "id": "viii",
+              "text": "Future research"
+            }
+          ]
+        },
+        {
+          "id": "r15",
+          "numbers": [
+            15
+          ],
+          "prompt": "Paragraph B",
+          "input": "single",
+          "options": [
+            {
+              "id": "i",
+              "text": "How a green roof is constructed"
+            },
+            {
+              "id": "ii",
+              "text": "Managing rainwater"
+            },
+            {
+              "id": "iii",
+              "text": "Reducing urban heat"
+            },
+            {
+              "id": "iv",
+              "text": "Benefits for wildlife"
+            },
+            {
+              "id": "v",
+              "text": "Costs and structural limits"
+            },
+            {
+              "id": "vi",
+              "text": "A long history"
+            },
+            {
+              "id": "vii",
+              "text": "Government rules"
+            },
+            {
+              "id": "viii",
+              "text": "Future research"
+            }
+          ]
+        },
+        {
+          "id": "r16",
+          "numbers": [
+            16
+          ],
+          "prompt": "Paragraph C",
+          "input": "single",
+          "options": [
+            {
+              "id": "i",
+              "text": "How a green roof is constructed"
+            },
+            {
+              "id": "ii",
+              "text": "Managing rainwater"
+            },
+            {
+              "id": "iii",
+              "text": "Reducing urban heat"
+            },
+            {
+              "id": "iv",
+              "text": "Benefits for wildlife"
+            },
+            {
+              "id": "v",
+              "text": "Costs and structural limits"
+            },
+            {
+              "id": "vi",
+              "text": "A long history"
+            },
+            {
+              "id": "vii",
+              "text": "Government rules"
+            },
+            {
+              "id": "viii",
+              "text": "Future research"
+            }
+          ]
+        },
+        {
+          "id": "r17",
+          "numbers": [
+            17
+          ],
+          "prompt": "Paragraph D",
+          "input": "single",
+          "options": [
+            {
+              "id": "i",
+              "text": "How a green roof is constructed"
+            },
+            {
+              "id": "ii",
+              "text": "Managing rainwater"
+            },
+            {
+              "id": "iii",
+              "text": "Reducing urban heat"
+            },
+            {
+              "id": "iv",
+              "text": "Benefits for wildlife"
+            },
+            {
+              "id": "v",
+              "text": "Costs and structural limits"
+            },
+            {
+              "id": "vi",
+              "text": "A long history"
+            },
+            {
+              "id": "vii",
+              "text": "Government rules"
+            },
+            {
+              "id": "viii",
+              "text": "Future research"
+            }
+          ]
+        },
+        {
+          "id": "r18",
+          "numbers": [
+            18
+          ],
+          "prompt": "Paragraph E",
+          "input": "single",
+          "options": [
+            {
+              "id": "i",
+              "text": "How a green roof is constructed"
+            },
+            {
+              "id": "ii",
+              "text": "Managing rainwater"
+            },
+            {
+              "id": "iii",
+              "text": "Reducing urban heat"
+            },
+            {
+              "id": "iv",
+              "text": "Benefits for wildlife"
+            },
+            {
+              "id": "v",
+              "text": "Costs and structural limits"
+            },
+            {
+              "id": "vi",
+              "text": "A long history"
+            },
+            {
+              "id": "vii",
+              "text": "Government rules"
+            },
+            {
+              "id": "viii",
+              "text": "Future research"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg5",
+      "instruction": "Do the following statements agree with the information given in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "presentation": "judgment",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r19",
+          "numbers": [
+            19
+          ],
+          "prompt": "Extensive green roofs need more maintenance than intensive ones.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r20",
+          "numbers": [
+            20
+          ],
+          "prompt": "Green roofs can reduce the amount of rainwater entering drains.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r21",
+          "numbers": [
+            21
+          ],
+          "prompt": "Green roofs always lower a building's energy use.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r22",
+          "numbers": [
+            22
+          ],
+          "prompt": "Stuttgart has required green roofs on many new buildings.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r23",
+          "numbers": [
+            23
+          ],
+          "prompt": "The main barrier to green roofs is a lack of suitable plants.",
+          "input": "single",
+          "options": [
+            {
+              "id": "TRUE",
+              "text": "TRUE"
+            },
+            {
+              "id": "FALSE",
+              "text": "FALSE"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg6",
+      "instruction": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "presentation": "completion",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r24",
+          "numbers": [
+            24
+          ],
+          "prompt": "Green roofs can reduce the risk of ______ after heavy rain.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r25",
+          "numbers": [
+            25
+          ],
+          "prompt": "They can also provide ______ for birds and insects.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r26",
+          "numbers": [
+            26
+          ],
+          "prompt": "However, the ______ of a building must be strong enough to support the extra weight.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg7",
+      "instruction": "Choose the correct letter, A, B, C or D.",
+      "presentation": "plain",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r27",
+          "numbers": [
+            27
+          ],
+          "prompt": "What does the passage say about the purpose of sleep?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is fully understood."
+            },
+            {
+              "id": "B",
+              "text": "It is still debated."
+            },
+            {
+              "id": "C",
+              "text": "It is only for memory."
+            },
+            {
+              "id": "D",
+              "text": "It is only for physical rest."
+            }
+          ]
+        },
+        {
+          "id": "r28",
+          "numbers": [
+            28
+          ],
+          "prompt": "The glymphatic system is most active during ______.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "REM sleep"
+            },
+            {
+              "id": "B",
+              "text": "deep NREM sleep"
+            },
+            {
+              "id": "C",
+              "text": "wakefulness"
+            },
+            {
+              "id": "D",
+              "text": "light sleep"
+            }
+          ]
+        },
+        {
+          "id": "r29",
+          "numbers": [
+            29
+          ],
+          "prompt": "The memory experiment showed that ______.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "sleep improved recall"
+            },
+            {
+              "id": "B",
+              "text": "sleep had no effect on memory"
+            },
+            {
+              "id": "C",
+              "text": "caffeine improved memory"
+            },
+            {
+              "id": "D",
+              "text": "REM sleep was irrelevant"
+            }
+          ]
+        },
+        {
+          "id": "r30",
+          "numbers": [
+            30
+          ],
+          "prompt": "What does the writer say about the claim that six hours of sleep is enough?",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "It is true for most adults."
+            },
+            {
+              "id": "B",
+              "text": "It is supported by research."
+            },
+            {
+              "id": "C",
+              "text": "It is a myth."
+            },
+            {
+              "id": "D",
+              "text": "It is only true for older adults."
+            }
+          ]
+        },
+        {
+          "id": "r31",
+          "numbers": [
+            31
+          ],
+          "prompt": "Shift workers are at greater risk because ______.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "they sleep too much"
+            },
+            {
+              "id": "B",
+              "text": "their circadian rhythm is disrupted"
+            },
+            {
+              "id": "C",
+              "text": "they exercise less"
+            },
+            {
+              "id": "D",
+              "text": "they drink more coffee"
+            }
+          ]
+        },
+        {
+          "id": "r32",
+          "numbers": [
+            32
+          ],
+          "prompt": "The writer's main advice is to ______.",
+          "input": "single",
+          "options": [
+            {
+              "id": "A",
+              "text": "sleep longer at weekends"
+            },
+            {
+              "id": "B",
+              "text": "keep a consistent schedule"
+            },
+            {
+              "id": "C",
+              "text": "avoid all screens"
+            },
+            {
+              "id": "D",
+              "text": "take sleeping pills"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg8",
+      "instruction": "Do the following statements agree with the claims of the writer? Write YES, NO or NOT GIVEN.",
+      "presentation": "judgment",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r33",
+          "numbers": [
+            33
+          ],
+          "prompt": "Scientists agree on every function of sleep.",
+          "input": "single",
+          "options": [
+            {
+              "id": "YES",
+              "text": "YES"
+            },
+            {
+              "id": "NO",
+              "text": "NO"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r34",
+          "numbers": [
+            34
+          ],
+          "prompt": "The brain clears more waste during sleep than when awake.",
+          "input": "single",
+          "options": [
+            {
+              "id": "YES",
+              "text": "YES"
+            },
+            {
+              "id": "NO",
+              "text": "NO"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r35",
+          "numbers": [
+            35
+          ],
+          "prompt": "A long lie-in at the weekend can fully repay sleep debt.",
+          "input": "single",
+          "options": [
+            {
+              "id": "YES",
+              "text": "YES"
+            },
+            {
+              "id": "NO",
+              "text": "NO"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        },
+        {
+          "id": "r36",
+          "numbers": [
+            36
+          ],
+          "prompt": "Morning light helps regulate the body clock.",
+          "input": "single",
+          "options": [
+            {
+              "id": "YES",
+              "text": "YES"
+            },
+            {
+              "id": "NO",
+              "text": "NO"
+            },
+            {
+              "id": "NOT GIVEN",
+              "text": "NOT GIVEN"
+            }
+          ]
+        }
+      ],
+      "reusableOptions": false
+    },
+    {
+      "id": "rg9",
+      "instruction": "Complete the summary below. Write ONE WORD ONLY for each answer.",
+      "presentation": "completion",
+      "blocks": [],
+      "items": [
+        {
+          "id": "r37",
+          "numbers": [
+            37
+          ],
+          "prompt": "During deep sleep, the brain's ______ system removes waste products.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r38",
+          "numbers": [
+            38
+          ],
+          "prompt": "This may help protect against ______, including Alzheimer's disease.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r39",
+          "numbers": [
+            39
+          ],
+          "prompt": "Sleep also helps consolidate ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        },
+        {
+          "id": "r40",
+          "numbers": [
+            40
+          ],
+          "prompt": "Adults should try to keep a regular ______.",
+          "input": "text",
+          "wordRule": {
+            "maxWords": 1,
+            "numberAllowance": 0
+          }
+        }
+      ],
+      "reusableOptions": false
+    }
+  ]
+}

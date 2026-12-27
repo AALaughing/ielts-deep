@@ -1,0 +1,1816 @@
+{
+  "items": {
+    "l1": {
+      "explanation": "The caller spells her name: Sarah Whitfield.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 19085,
+          "endMs": 23590
+        }
+      ]
+    },
+    "l2": {
+      "explanation": "She asks for 'the fourteenth of June'.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 27415,
+          "endMs": 28965
+        }
+      ]
+    },
+    "l3": {
+      "explanation": "She is expecting about eighty guests.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 32735,
+          "endMs": 33845
+        }
+      ]
+    },
+    "l4": {
+      "explanation": "The receptionist offers the Garden Room.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 34495,
+          "endMs": 38940
+        }
+      ]
+    },
+    "l5": {
+      "explanation": "The deposit is two hundred and fifty pounds (£250).",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 43210,
+          "endMs": 46110
+        }
+      ]
+    },
+    "l6": {
+      "explanation": "The phone number is 07700 900431.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 51755,
+          "endMs": 56130
+        }
+      ]
+    },
+    "l7": {
+      "explanation": "The evening buffet is included; table decorations are extra.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 60800,
+          "endMs": 66875
+        }
+      ]
+    },
+    "l8": {
+      "explanation": "Guests should use the overflow car park behind the hotel.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 70014,
+          "endMs": 81209
+        }
+      ]
+    },
+    "l9": {
+      "explanation": "The room is available until midnight, but music must stop at 11:30.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 84739,
+          "endMs": 89364
+        }
+      ]
+    },
+    "l10": {
+      "explanation": "She needs to send the guest list by 1 June.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp1",
+          "startMs": 93174,
+          "endMs": 100480
+        }
+      ]
+    },
+    "l11": {
+      "explanation": "The festival was first held in 2005.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 14129,
+          "endMs": 22009
+        }
+      ]
+    },
+    "l12": {
+      "explanation": "The main aim is to raise money for the local children's charity.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 22659,
+          "endMs": 30329
+        }
+      ]
+    },
+    "l13": {
+      "explanation": "Electric bike trials are new this year.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 35284,
+          "endMs": 43774
+        }
+      ]
+    },
+    "l14": {
+      "explanation": "The festival is at the old railway station.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 44424,
+          "endMs": 54489
+        }
+      ]
+    },
+    "l15": {
+      "explanation": "Volunteers receive a free lunch and a festival T-shirt.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 55139,
+          "endMs": 62819
+        }
+      ]
+    },
+    "l16": {
+      "explanation": "The family picnic at 10:30 is suitable for children.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 63469,
+          "endMs": 74784
+        }
+      ]
+    },
+    "l17": {
+      "explanation": "The guided ride at 11:00 is for beginners.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 75434,
+          "endMs": 82809
+        }
+      ]
+    },
+    "l18": {
+      "explanation": "Experienced cyclists can enter the racing event at 2:00.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 83459,
+          "endMs": 90179
+        }
+      ]
+    },
+    "l19": {
+      "explanation": "The history walk at 3:30 covers the old station and railway.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp2",
+          "startMs": 99814,
+          "endMs": 108409
+        }
+      ]
+    },
+    "l20": {
+      "explanation": "The project focuses on community wellbeing.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 21844,
+          "endMs": 28475
+        }
+      ]
+    },
+    "l21": {
+      "explanation": "The site was chosen because it has a wide variety of users.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 34060,
+          "endMs": 42137
+        }
+      ]
+    },
+    "l22": {
+      "explanation": "The main problem was a low survey response rate (20 people).",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 53554,
+          "endMs": 62849
+        }
+      ]
+    },
+    "l23": {
+      "explanation": "Older residents used the garden more than expected.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 67629,
+          "endMs": 74886
+        }
+      ]
+    },
+    "l24": {
+      "explanation": "They will present their findings at the student conference.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 78705,
+          "endMs": 87071
+        }
+      ]
+    },
+    "l25": {
+      "explanation": "The introduction has too much detail about previous studies.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 93316,
+          "endMs": 98331
+        }
+      ]
+    },
+    "l26": {
+      "explanation": "The methodology needs a clearer site map.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 98980,
+          "endMs": 104811
+        }
+      ]
+    },
+    "l27": {
+      "explanation": "The results need more quotes from residents.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 105460,
+          "endMs": 111276
+        }
+      ]
+    },
+    "l28": {
+      "explanation": "The conclusion's recommendation on opening hours is unrealistic.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 117170,
+          "endMs": 125825
+        }
+      ]
+    },
+    "l29": {
+      "explanation": "The discussion should compare the findings with the Melbourne study.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp3",
+          "startMs": 111925,
+          "endMs": 116520
+        }
+      ]
+    },
+    "l30": {
+      "explanation": "Leaves fell into boiling water, according to the legend.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 17730,
+          "endMs": 24115
+        }
+      ]
+    },
+    "l31": {
+      "explanation": "Tea was first used as a medicine.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 24765,
+          "endMs": 28695
+        }
+      ]
+    },
+    "l32": {
+      "explanation": "Dutch traders brought tea to Europe in the 17th century.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 39275,
+          "endMs": 42955
+        }
+      ]
+    },
+    "l33": {
+      "explanation": "High taxation led to widespread smuggling.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 47885,
+          "endMs": 52755
+        }
+      ]
+    },
+    "l34": {
+      "explanation": "Tea clippers raced from China to London.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 57760,
+          "endMs": 63345
+        }
+      ]
+    },
+    "l35": {
+      "explanation": "The telegraph let traders learn about prices faster.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 68615,
+          "endMs": 73725
+        }
+      ]
+    },
+    "l36": {
+      "explanation": "The first successful plantations were in Assam.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 74375,
+          "endMs": 79145
+        }
+      ]
+    },
+    "l37": {
+      "explanation": "The opium trade was closely linked to tea.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 85325,
+          "endMs": 90765
+        }
+      ]
+    },
+    "l38": {
+      "explanation": "By 1900 tea was also grown in Ceylon.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 91415,
+          "endMs": 96850
+        }
+      ]
+    },
+    "l39": {
+      "explanation": "China is still the largest producer of tea.",
+      "audioEvidence": [
+        {
+          "segmentId": "seg-lp4",
+          "startMs": 101340,
+          "endMs": 105555
+        }
+      ]
+    },
+    "r1": {
+      "explanation": "The draisine had no pedals; the rider pushed against the ground.",
+      "evidence": [
+        {
+          "blockId": "r1a",
+          "start": 239,
+          "end": 252
+        }
+      ]
+    },
+    "r2": {
+      "explanation": "Its iron tyres and rigid frame made it uncomfortable, hence 'boneshaker'.",
+      "evidence": [
+        {
+          "blockId": "r1b",
+          "start": 192,
+          "end": 236
+        }
+      ]
+    },
+    "r3": {
+      "explanation": "The penny-farthing's high seat made falls serious; the Rover was much safer.",
+      "evidence": [
+        {
+          "blockId": "r1c",
+          "start": 181,
+          "end": 204
+        }
+      ]
+    },
+    "r4": {
+      "explanation": "The Rover had 'a chain driving the rear wheel'.",
+      "evidence": [
+        {
+          "blockId": "r1c",
+          "start": 303,
+          "end": 333
+        }
+      ]
+    },
+    "r5": {
+      "explanation": "Skirts became shorter and divided skirts became acceptable for cycling.",
+      "evidence": [
+        {
+          "blockId": "r1d",
+          "start": 232,
+          "end": 253
+        }
+      ]
+    },
+    "r6": {
+      "explanation": "The decline in the 1950s was caused by rising car ownership, not fuel shortages; the oil crisis came in the 1970s.",
+      "evidence": [
+        {
+          "blockId": "r1e",
+          "start": 57,
+          "end": 100
+        }
+      ]
+    },
+    "r7": {
+      "explanation": "The passage calls the draisine a 'wooden machine'.",
+      "evidence": [
+        {
+          "blockId": "r1a",
+          "start": 152,
+          "end": 174
+        }
+      ]
+    },
+    "r8": {
+      "explanation": "Pedals were added 'directly to the front wheel'.",
+      "evidence": [
+        {
+          "blockId": "r1b",
+          "start": 37,
+          "end": 71
+        }
+      ]
+    },
+    "r9": {
+      "explanation": "The Rover had 'a much lower seat'.",
+      "evidence": [
+        {
+          "blockId": "r1c",
+          "start": 339,
+          "end": 356
+        }
+      ]
+    },
+    "r10": {
+      "explanation": "The pneumatic tyre made cycling 'far more comfortable'.",
+      "evidence": [
+        {
+          "blockId": "r1c",
+          "start": 439,
+          "end": 459
+        }
+      ]
+    },
+    "r11": {
+      "explanation": "The velocipede was nicknamed the 'boneshaker'.",
+      "evidence": [
+        {
+          "blockId": "r1b",
+          "start": 225,
+          "end": 235
+        }
+      ]
+    },
+    "r12": {
+      "explanation": "The Rover safety bicycle, introduced in 1885, made cycling safer.",
+      "evidence": [
+        {
+          "blockId": "r1c",
+          "start": 245,
+          "end": 265
+        }
+      ]
+    },
+    "r13": {
+      "explanation": "The passage identifies the 1950s as the period of decline.",
+      "evidence": [
+        {
+          "blockId": "r1e",
+          "start": 43,
+          "end": 55
+        }
+      ]
+    },
+    "r14": {
+      "explanation": "Paragraph A describes the layers and the two types of green roof.",
+      "evidence": [
+        {
+          "blockId": "r2a",
+          "start": 113,
+          "end": 148
+        }
+      ]
+    },
+    "r15": {
+      "explanation": "Paragraph B focuses on rainwater and flooding.",
+      "evidence": [
+        {
+          "blockId": "r2b",
+          "start": 59,
+          "end": 78
+        }
+      ]
+    },
+    "r16": {
+      "explanation": "Paragraph C focuses on temperature and the urban heat island.",
+      "evidence": [
+        {
+          "blockId": "r2c",
+          "start": 185,
+          "end": 202
+        }
+      ]
+    },
+    "r17": {
+      "explanation": "Paragraph D focuses on habitat and wildlife.",
+      "evidence": [
+        {
+          "blockId": "r2d",
+          "start": 0,
+          "end": 30
+        }
+      ]
+    },
+    "r18": {
+      "explanation": "Paragraph E focuses on cost, weight and maintenance problems.",
+      "evidence": [
+        {
+          "blockId": "r2e",
+          "start": 0,
+          "end": 39
+        }
+      ]
+    },
+    "r19": {
+      "explanation": "Extensive roofs need less maintenance; intensive roofs need more.",
+      "evidence": [
+        {
+          "blockId": "r2a",
+          "start": 506,
+          "end": 527
+        }
+      ]
+    },
+    "r20": {
+      "explanation": "A green roof absorbs water and slows runoff.",
+      "evidence": [
+        {
+          "blockId": "r2b",
+          "start": 184,
+          "end": 210
+        }
+      ]
+    },
+    "r21": {
+      "explanation": "Savings depend on climate, insulation and roof depth; the passage does not say 'always'.",
+      "evidence": [
+        {
+          "blockId": "r2c",
+          "start": 376,
+          "end": 409
+        }
+      ]
+    },
+    "r22": {
+      "explanation": "Stuttgart has required green roofs on many new buildings since the 1980s.",
+      "evidence": [
+        {
+          "blockId": "r2f",
+          "start": 69,
+          "end": 113
+        }
+      ]
+    },
+    "r23": {
+      "explanation": "The main problems are cost and structural weight, not a lack of plants.",
+      "evidence": [
+        {
+          "blockId": "r2e",
+          "start": 41,
+          "end": 70
+        }
+      ]
+    },
+    "r24": {
+      "explanation": "Absorbing rain reduces the risk of flooding.",
+      "evidence": [
+        {
+          "blockId": "r2b",
+          "start": 267,
+          "end": 294
+        }
+      ]
+    },
+    "r25": {
+      "explanation": "Green roofs can provide habitat for birds and insects.",
+      "evidence": [
+        {
+          "blockId": "r2d",
+          "start": 48,
+          "end": 73
+        }
+      ]
+    },
+    "r26": {
+      "explanation": "The building's structure must support the extra weight.",
+      "evidence": [
+        {
+          "blockId": "r2e",
+          "start": 80,
+          "end": 127
+        }
+      ]
+    },
+    "r27": {
+      "explanation": "The passage says there is no single explanation that satisfies all researchers.",
+      "evidence": [
+        {
+          "blockId": "r3a",
+          "start": 152,
+          "end": 173
+        }
+      ]
+    },
+    "r28": {
+      "explanation": "The glymphatic system clears waste during deep sleep.",
+      "evidence": [
+        {
+          "blockId": "r3c",
+          "start": 110,
+          "end": 146
+        }
+      ]
+    },
+    "r29": {
+      "explanation": "Students who slept remembered more than those who stayed awake.",
+      "evidence": [
+        {
+          "blockId": "r3b",
+          "start": 371,
+          "end": 417
+        }
+      ]
+    },
+    "r30": {
+      "explanation": "The passage calls the six-hour claim a myth for most adults.",
+      "evidence": [
+        {
+          "blockId": "r3e",
+          "start": 278,
+          "end": 295
+        }
+      ]
+    },
+    "r31": {
+      "explanation": "Shift work puts the daily clock and sleep pressure out of step.",
+      "evidence": [
+        {
+          "blockId": "r3d",
+          "start": 415,
+          "end": 439
+        }
+      ]
+    },
+    "r32": {
+      "explanation": "The writer advises a regular schedule, including weekends.",
+      "evidence": [
+        {
+          "blockId": "r3f",
+          "start": 180,
+          "end": 211
+        }
+      ]
+    },
+    "r33": {
+      "explanation": "The passage says there is no single explanation accepted by all researchers.",
+      "evidence": [
+        {
+          "blockId": "r3a",
+          "start": 152,
+          "end": 173
+        }
+      ]
+    },
+    "r34": {
+      "explanation": "The glymphatic system clears more waste during sleep than during wakefulness.",
+      "evidence": [
+        {
+          "blockId": "r3c",
+          "start": 219,
+          "end": 268
+        }
+      ]
+    },
+    "r35": {
+      "explanation": "The passage says a weekend lie-in cannot fully repay sleep debt."
+    },
+    "r36": {
+      "explanation": "Morning light helps set the body clock.",
+      "evidence": [
+        {
+          "blockId": "r3f",
+          "start": 236,
+          "end": 277
+        }
+      ]
+    },
+    "r37": {
+      "explanation": "The glymphatic system removes waste products.",
+      "evidence": [
+        {
+          "blockId": "r3c",
+          "start": 201,
+          "end": 218
+        }
+      ]
+    },
+    "r38": {
+      "explanation": "Long-term sleep problems may increase the risk of conditions such as Alzheimer's disease.",
+      "evidence": [
+        {
+          "blockId": "r3c",
+          "start": 303,
+          "end": 332
+        }
+      ]
+    },
+    "r39": {
+      "explanation": "Sleep helps consolidate memories.",
+      "evidence": [
+        {
+          "blockId": "r3b",
+          "start": 271,
+          "end": 291
+        }
+      ]
+    },
+    "r40": {
+      "explanation": "The passage advises keeping a regular routine and sleep schedule.",
+      "evidence": [
+        {
+          "blockId": "r3f",
+          "start": 180,
+          "end": 211
+        }
+      ]
+    }
+  },
+  "transcript": [
+    {
+      "id": "tr-p1-01",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: Good morning, Riverside Hotel. How can I help you?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 7490,
+      "endMs": 11205
+    },
+    {
+      "id": "tr-p1-02",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: Hello. I'd like to book a room for a wedding reception."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 11855,
+      "endMs": 15340
+    },
+    {
+      "id": "tr-p1-03",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: Certainly. Could I take your name first?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 15990,
+      "endMs": 18435
+    },
+    {
+      "id": "tr-p1-04",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: Yes, it's Sarah Whitfield. That's W-H-I-T-F-I-E-L-D."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 19085,
+      "endMs": 23590
+    },
+    {
+      "id": "tr-p1-05",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: Thank you. And what date would you like?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 24240,
+      "endMs": 26765
+    },
+    {
+      "id": "tr-p1-06",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: The fourteenth of June."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 27415,
+      "endMs": 28965
+    },
+    {
+      "id": "tr-p1-07",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: How many guests are you expecting?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 29615,
+      "endMs": 32085
+    },
+    {
+      "id": "tr-p1-08",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: About eighty."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 32735,
+      "endMs": 33845
+    },
+    {
+      "id": "tr-p1-09",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: We have the Garden Room available. It holds up to one hundred people."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 34495,
+      "endMs": 38940
+    },
+    {
+      "id": "tr-p1-10",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: That sounds perfect. How much is the deposit?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 39590,
+      "endMs": 42560
+    },
+    {
+      "id": "tr-p1-11",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: The deposit is two hundred and fifty pounds."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 43210,
+      "endMs": 46110
+    },
+    {
+      "id": "tr-p1-12",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: And could I give you my phone number?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 46760,
+      "endMs": 49055
+    },
+    {
+      "id": "tr-p1-13",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: Yes, please."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 49705,
+      "endMs": 51105
+    },
+    {
+      "id": "tr-p1-14",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: It's zero seven seven zero zero, nine zero zero, four three one."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 51755,
+      "endMs": 56130
+    },
+    {
+      "id": "tr-p1-15",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: Now, does the price include table decorations?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 56780,
+      "endMs": 60150
+    },
+    {
+      "id": "tr-p1-16",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: The price includes the evening buffet. Table decorations are extra. Parking is free for your guests."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 60800,
+      "endMs": 66875
+    },
+    {
+      "id": "tr-p1-17",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: Good. Where should they park?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 67524,
+      "endMs": 69364
+    },
+    {
+      "id": "tr-p1-18",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: The main car park is for hotel guests staying overnight. For your reception, please ask guests to use the overflow car park behind the hotel. The car park across the road is closed for repairs."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 70014,
+      "endMs": 81209
+    },
+    {
+      "id": "tr-p1-19",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: And what time must the music finish?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 81859,
+      "endMs": 84089
+    },
+    {
+      "id": "tr-p1-20",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: The room is yours until midnight, but the music must stop at half past eleven."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 84739,
+      "endMs": 89364
+    },
+    {
+      "id": "tr-p1-21",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: Finally, what do I need to send you?"
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 90014,
+      "endMs": 92524
+    },
+    {
+      "id": "tr-p1-22",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: Please send your guest list by the first of June. Menu choices aren't needed until the day, and we already have your deposit."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 93174,
+      "endMs": 100480
+    },
+    {
+      "id": "tr-p1-23",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Sarah: Perfect. Thank you very much."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 101129,
+      "endMs": 103204
+    },
+    {
+      "id": "tr-p1-24",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Receptionist: You're welcome. Goodbye."
+        }
+      ],
+      "segmentId": "seg-lp1",
+      "startMs": 103854,
+      "endMs": 105569
+    },
+    {
+      "id": "tr-p2-01",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: Hello, and welcome to the Bramley Cycling Festival. I'm Mark Evans, and I'm one of the organisers."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 6320,
+      "endMs": 13480
+    },
+    {
+      "id": "tr-p2-02",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: The festival was first held in two thousand and five. It began as a small event with just fifty cyclists."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 14129,
+      "endMs": 22009
+    },
+    {
+      "id": "tr-p2-03",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: Since then it has grown, but our main aim has not changed. We want to raise money for the local children's charity."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 22659,
+      "endMs": 30329
+    },
+    {
+      "id": "tr-p2-04",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: Last year we raised over twelve thousand pounds."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 30979,
+      "endMs": 34634
+    },
+    {
+      "id": "tr-p2-05",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: This year there is something new: electric bike trials. You can test an electric bike on a short course near the main tent."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 35284,
+      "endMs": 43774
+    },
+    {
+      "id": "tr-p2-06",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: The festival takes place at the old railway station. The station closed in nineteen sixty-eight, and the site has been a community centre since then."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 44424,
+      "endMs": 54489
+    },
+    {
+      "id": "tr-p2-07",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: If you are volunteering, please come to the information desk. All volunteers receive a free lunch and a festival T-shirt."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 55139,
+      "endMs": 62819
+    },
+    {
+      "id": "tr-p2-08",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: Now let me tell you about the activities. At half past ten, there is a family picnic on the grass beside the station. It's suitable for children of all ages."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 63469,
+      "endMs": 74784
+    },
+    {
+      "id": "tr-p2-09",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: At eleven o'clock, we have a guided ride for beginners. It covers about five kilometres and finishes back here."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 75434,
+      "endMs": 82809
+    },
+    {
+      "id": "tr-p2-10",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: For experienced cyclists, the racing event starts at two o'clock. You need your own bike and a helmet."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 83459,
+      "endMs": 90179
+    },
+    {
+      "id": "tr-p2-11",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: If your bike has a problem, bring it to the repair clinic. Our mechanics will be there all day and will fix minor problems for free."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 90829,
+      "endMs": 99164
+    },
+    {
+      "id": "tr-p2-12",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: At half past three, there is a history walk. A local historian will show you the old station buildings and talk about the railway."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 99814,
+      "endMs": 108409
+    },
+    {
+      "id": "tr-p2-13",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: There is also a film screening at four o'clock in the main hall. The film is about cycling across Europe."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 109059,
+      "endMs": 116099
+    },
+    {
+      "id": "tr-p2-14",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: Food and drinks are available all day from the cafe. Please note that dogs are not allowed on the festival site, except guide dogs."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 116749,
+      "endMs": 125214
+    },
+    {
+      "id": "tr-p2-15",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Mark: Finally, the festival closes at six o'clock. We hope you have a wonderful day."
+        }
+      ],
+      "segmentId": "seg-lp2",
+      "startMs": 125864,
+      "endMs": 131039
+    },
+    {
+      "id": "tr-p3-01",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: Come in, Maya and Tom. How is your rooftop garden project going?"
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 7405,
+      "endMs": 12285
+    },
+    {
+      "id": "tr-p3-02",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Maya: It's going well, Dr Lane. We've finished the interviews."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 12935,
+      "endMs": 16725
+    },
+    {
+      "id": "tr-p3-03",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: Good. Remind me what the main focus of the project is."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 17375,
+      "endMs": 21195
+    },
+    {
+      "id": "tr-p3-04",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Maya: We're looking at how rooftop gardens affect community wellbeing, rather than food production or building insulation."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 21844,
+      "endMs": 28475
+    },
+    {
+      "id": "tr-p3-05",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: That's a useful angle. Why did you choose the site on Mill Street?"
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 29124,
+      "endMs": 33410
+    },
+    {
+      "id": "tr-p3-06",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tom: We chose it because it is used by a wide variety of people: office workers, parents with young children, and older residents."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 34060,
+      "endMs": 42137
+    },
+    {
+      "id": "tr-p3-07",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tom: It wasn't the easiest site to access, and it had been renovated recently, but the mix of users was the main reason."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 42787,
+      "endMs": 50249
+    },
+    {
+      "id": "tr-p3-08",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: What problems did you have?"
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 50899,
+      "endMs": 52904
+    },
+    {
+      "id": "tr-p3-09",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Maya: The equipment worked fine and we got permission without delay. The main problem was the survey. Only twenty people responded, so the response rate was low."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 53554,
+      "endMs": 62849
+    },
+    {
+      "id": "tr-p3-10",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: That's a common issue. What surprised you most?"
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 63499,
+      "endMs": 66979
+    },
+    {
+      "id": "tr-p3-11",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Tom: We expected younger people to use the garden most, but actually older residents used it more than any other group."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 67629,
+      "endMs": 74886
+    },
+    {
+      "id": "tr-p3-12",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: Interesting. What will you do next?"
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 75536,
+      "endMs": 78056
+    },
+    {
+      "id": "tr-p3-13",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Maya: We're going to present our findings at the student conference next month. We don't need a bigger sample, and we don't want to change the method now."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 78705,
+      "endMs": 87071
+    },
+    {
+      "id": "tr-p3-14",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: Good. Now let's look at your report. I have a few comments on the sections."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 87720,
+      "endMs": 92666
+    },
+    {
+      "id": "tr-p3-15",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: The introduction has too much detail about previous studies. Cut it down."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 93316,
+      "endMs": 98331
+    },
+    {
+      "id": "tr-p3-16",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: In the methodology, the map of the site needs to be clearer. Readers can't tell where the garden is."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 98980,
+      "endMs": 104811
+    },
+    {
+      "id": "tr-p3-17",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: The results section is strong, but you should include more quotes from the residents."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 105460,
+      "endMs": 111276
+    },
+    {
+      "id": "tr-p3-18",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: In the discussion, you need to compare your findings with the Melbourne study."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 111925,
+      "endMs": 116520
+    },
+    {
+      "id": "tr-p3-19",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: And in the conclusion, the recommendation about opening hours is unrealistic. The garden is only open during office hours."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 117170,
+      "endMs": 125825
+    },
+    {
+      "id": "tr-p3-20",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Dr Lane: Overall, a solid project. Let's meet again next week."
+        }
+      ],
+      "segmentId": "seg-lp3",
+      "startMs": 126475,
+      "endMs": 130715
+    },
+    {
+      "id": "tr-p4-01",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: Good morning. Today I'm going to talk about the history of tea."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 5855,
+      "endMs": 9685
+    },
+    {
+      "id": "tr-p4-02",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: According to Chinese legend, tea was discovered by the emperor Shen Nong in twenty-seven twenty-seven BC."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 10335,
+      "endMs": 17080
+    },
+    {
+      "id": "tr-p4-03",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: He was boiling water in his garden when a few leaves fell into the pot. He tasted the drink and found it refreshing."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 17730,
+      "endMs": 24115
+    },
+    {
+      "id": "tr-p4-04",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: At first, tea was used as a medicine rather than an everyday drink."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 24765,
+      "endMs": 28695
+    },
+    {
+      "id": "tr-p4-05",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: It was valued for its ability to help people stay awake and recover from illness."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 29345,
+      "endMs": 34170
+    },
+    {
+      "id": "tr-p4-06",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: Tea remained largely unknown outside China for centuries."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 34820,
+      "endMs": 38625
+    },
+    {
+      "id": "tr-p4-07",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: In the seventeenth century, Dutch traders brought tea to Europe."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 39275,
+      "endMs": 42955
+    },
+    {
+      "id": "tr-p4-08",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: It soon became popular in the Netherlands and later in Britain."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 43605,
+      "endMs": 47235
+    },
+    {
+      "id": "tr-p4-09",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: The British government placed a high tax on tea. This led to widespread smuggling."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 47885,
+      "endMs": 52755
+    },
+    {
+      "id": "tr-p4-10",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: Smugglers brought tea into the country without paying the tax."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 53405,
+      "endMs": 57110
+    },
+    {
+      "id": "tr-p4-11",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: In the nineteenth century, fast sailing ships called tea clippers raced from China to London."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 57760,
+      "endMs": 63345
+    },
+    {
+      "id": "tr-p4-12",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: The first ship to arrive could sell its cargo at a higher price."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 63995,
+      "endMs": 67965
+    },
+    {
+      "id": "tr-p4-13",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: The invention of the telegraph helped traders find out about prices much faster."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 68615,
+      "endMs": 73725
+    },
+    {
+      "id": "tr-p4-14",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: Tea was also grown in India. The first successful plantations were in Assam."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 74375,
+      "endMs": 79145
+    },
+    {
+      "id": "tr-p4-15",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: The British East India Company played a major role in the expansion of tea growing."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 79795,
+      "endMs": 84675
+    },
+    {
+      "id": "tr-p4-16",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: The opium trade was closely linked to tea. Britain sold opium to China to pay for tea."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 85325,
+      "endMs": 90765
+    },
+    {
+      "id": "tr-p4-17",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: By nineteen hundred, tea was also being grown in Ceylon, which is now Sri Lanka."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 91415,
+      "endMs": 96850
+    },
+    {
+      "id": "tr-p4-18",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: Today, tea is grown in more than forty countries."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 97500,
+      "endMs": 100690
+    },
+    {
+      "id": "tr-p4-19",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: China is still the largest producer, followed by India and Kenya."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 101340,
+      "endMs": 105555
+    },
+    {
+      "id": "tr-p4-20",
+      "type": "paragraph",
+      "runs": [
+        {
+          "type": "text",
+          "text": "Lecturer: In many countries, tea is now the most popular drink after water."
+        }
+      ],
+      "segmentId": "seg-lp4",
+      "startMs": 106204,
+      "endMs": 110455
+    }
+  ]
+}

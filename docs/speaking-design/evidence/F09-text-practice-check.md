@@ -1,0 +1,10 @@
+# F09 — Text practice, autosaved draft, and immutable submission
+
+- Status: PASS.
+- Goal: start a one-question text practice from the question bank; save drafts locally; restore a draft by reopening the session; reject empty answers; lock the original answer after submission.
+- Files changed: `speaking/repository.py`, `speaking/routes.py`, `static/js/app.js`, `static/js/speaking/library.js`, `static/js/speaking/practice.js`, `static/style.css`, `tests/test_speaking.py`.
+- Automated tests: `.venv\Scripts\python.exe -m unittest discover -s tests -p test_speaking.py -v` — 8 tests passed. The text practice test reopens SQLite, verifies the original question snapshot and submitted text, and confirms both post-submit draft edits and repeated submits are rejected. JS syntax checks for `app.js`, `library.js`, and `practice.js` passed; Python compilation passed.
+- Isolated API integration: `POST /sessions` returned 201 and created one answer with a question snapshot; draft PUT persisted and GET restored it; whitespace-only submission returned 400; valid submission completed the practice; later draft edits and duplicate submit returned 409; application recreation still returned the completed session and original answer.
+- Browser acceptance against a temporary isolated database: clicked “开始文字练习” and reached the session route; typed an English answer and saw “已保存到本机”; browser refresh restored the same text. A whitespace-only answer showed the validation message and left the submit action available, with no submit request in the server log. After entering a real text answer, one click submitted it; the screen displayed the exact original in a read-only field and removed the submit button. Another refresh kept the same locked original. The first browser attempt exposed and fixed a route refresh issue and an async submit-button reference bug; the final single-click path passed. Temporary server was stopped; no production user answer data was added.
+- Session rule: each practice session stores one answer and a question snapshot. `submitted_text` is written once; draft updates after submission return HTTP 409.
+- Next target: F10.

@@ -1,0 +1,65 @@
+{
+  "source": "E:\\雅思资料库\\Aitingxie_QuestionBank\\data\\external\\aitingxie\\parsed\\speaking.json",
+  "mode": "import",
+  "dataDir": "user-data",
+  "stats": {
+    "topics": 92,
+    "questions": 642,
+    "matchedExtensionQuestions": 642,
+    "standardQuestionsWithoutExtension": 0,
+    "extensionQuestionsWithoutStandard": 0,
+    "parts": {
+      "1": 241,
+      "2": 58,
+      "3": 343
+    },
+    "withReference": 625,
+    "withoutReference": 17,
+    "promptAudioQuestions": 625,
+    "audioAssets": 4362,
+    "missingAudioMappings": 0,
+    "missingAudioFiles": 0,
+    "audioBytes": 1899520344
+  },
+  "p2Samples": [
+    {
+      "topic": "喜欢或不喜欢的高建筑",
+      "p2": "Describe a tall building you like or dislike\nYou should say:\nWhat it is used for\nWhere it is\nWhat it looks like\nAnd explain why you like/dislike it",
+      "cue": [
+        "What it is used for",
+        "Where it is",
+        "What it looks like",
+        "And explain why you like/dislike it"
+      ],
+      "p3": [
+        "1. Are there many tall buildings in your country?",
+        "2. What are the differences between those tall buildings in your country?",
+        "3. Why are different places laid out and designed differently?"
+      ]
+    },
+    {
+      "topic": "有趣视频",
+      "p2": "Describe an interesting video\nYou should say:\nWhen and where you watched it\nWhat it is about\nWhy you watched it\nAnd explain how you feel about it",
+      "cue": [
+        "When and where you watched it",
+        "What it is about",
+        "Why you watched it",
+        "And explain how you feel about it"
+      ],
+      "p3": [
+        "1. What kind of videos do people in your country like to watch?",
+        "2. Which is more helpful, watching videos or reading books?",
+        "3. What skills can people learn from watching videos?"
+      ]
+    }
+  ],
+  "expectedCountDifferences": [],
+  "importResult": {
+    "topics": 92,
+    "questions": 642,
+    "assets": 4362,
+    "copiedAssets": 0,
+    "reusedAssets": 4362,
+    "audioBytes": 1899520344
+  }
+}

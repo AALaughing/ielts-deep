@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>雅思口语助手 · UI 设计预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#e9edf5;color:#17233c;font:15px/1.6 system-ui,'Microsoft YaHei',sans-serif}header{padding:20px 28px;background:#fff;border-bottom:1px solid #dbe2ef}h1{font-size:22px;margin:0 0 5px}p{margin:0;color:#68778f}nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}button{padding:9px 17px;font:inherit;background:#f1f4fa;color:#23334e;border:0;border-radius:8px;cursor:pointer}button[aria-pressed=true]{background:#345fe6;color:#fff}button:focus-visible{outline:3px solid #98afff;outline-offset:3px}main{max-width:1480px;margin:24px auto;padding:0 16px}figure{margin:0}img{display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 12px 48px #18294912}figcaption{padding:16px 4px;color:#465570}footer{display:flex;gap:12px;justify-content:flex-end;padding:0 0 28px}a{color:#345fe6}
+</style>
+</head>
+<body>
+<header><h1>雅思口语助手 · UI 设计预览</h1><p>选择页面查看设计。图中按钮、成绩和记录仅用于展示；本预览不录音、不接入 AI、不保存练习数据。</p><nav aria-label="设计页面" id="pages"></nav></header>
+<main><figure><img id="screen" src="01-library.png" alt="口语题库页面设计"><figcaption id="caption"></figcaption></figure><footer><button id="previous">← 上一页</button><button id="next">下一页 →</button></footer><p><a href="product-design.md">功能设计</a> · <a href="technical-design.md">代码设计</a> · <a href="research.md">研究来源</a></p></main>
+<script>
+const screens=[
+['01-library','题库','卡片题库 + Part/话题筛选 + 一键模考 + 复习入口。'],
+['02-practice','自由练习','题目、作答和 AI 教练三栏。文字/语音可切换，反馈后继续讨论。'],
+['03-preflight','考前检查','先试音与试录，选择随机或固定套题，再开始正式计时。'],
+['04-mock','严格模考','图示为 Part 2 准备阶段。P1/P3 默认只听题，不显示转写或答案提示。'],
+['05-report','报告','本地转写 + Codex 原句分析，不展示没有音频评价依据的发音分和总分。'],
+['06-history','练习记录','保留每次回答；显示练习时长与复习记录，不把活动数据当成成绩。'],
+['07-settings','设置与数据','本地识别与朗读、Codex 联网文字教练、本地保存和备份。']];
+let current=0;const pages=document.getElementById('pages');
+screens.forEach((s,i)=>{const b=document.createElement('button');b.textContent=s[1];b.onclick=()=>show(i);pages.appendChild(b)});
+function show(i){current=(i+screens.length)%screens.length;const s=screens[current];document.getElementById('screen').src=s[0]+'.png';document.getElementById('screen').alt=s[1]+'页面设计';document.getElementById('caption').textContent=s[2];[...pages.children].forEach((b,n)=>b.setAttribute('aria-pressed',n===current));}
+document.getElementById('previous').onclick=()=>show(current-1);document.getElementById('next').onclick=()=>show(current+1);show(0);
+</script>
+</body></html>
